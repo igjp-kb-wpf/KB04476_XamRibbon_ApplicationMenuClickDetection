@@ -1,0 +1,25 @@
+﻿<Window
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:XamRibbonGroups"
+        xmlns:Custom="http://infragistics.com/Ribbon" x:Class="XamRibbonGroups.MainWindow"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="350" Width="525">
+    <Grid>
+
+        <Custom:XamRibbon x:Name="xamRibbon1">
+            <Custom:XamRibbon.ApplicationMenu>
+                <Custom:ApplicationMenu/>
+            </Custom:XamRibbon.ApplicationMenu>
+            <Custom:XamRibbon.QuickAccessToolbar>
+                <Custom:QuickAccessToolbar/>
+            </Custom:XamRibbon.QuickAccessToolbar>
+            <Custom:RibbonTabItem Name="tab1" Header="リボン タブ項目1"/>
+            <Custom:RibbonTabItem Name="tab2" Header="リボン タブ項目2"/>
+            <Custom:RibbonTabItem Name="tab3" Header="リボン タブ項目3"/>
+        </Custom:XamRibbon>
+
+    </Grid>
+</Window>
